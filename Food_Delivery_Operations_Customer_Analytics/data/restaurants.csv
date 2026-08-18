@@ -1,0 +1,91 @@
+restaurant_id,restaurant_name,cuisine,zone
+1,Restaurant_001,South Indian,South
+2,Restaurant_002,South Indian,West
+3,Restaurant_003,Fast Food,North
+4,Restaurant_004,Chinese,North
+5,Restaurant_005,South Indian,South
+6,Restaurant_006,Indian,East
+7,Restaurant_007,Continental,North
+8,Restaurant_008,Continental,South
+9,Restaurant_009,Indian,West
+10,Restaurant_010,South Indian,East
+11,Restaurant_011,South Indian,Central
+12,Restaurant_012,Fast Food,North
+13,Restaurant_013,Indian,South
+14,Restaurant_014,Fast Food,West
+15,Restaurant_015,Fast Food,Central
+16,Restaurant_016,Continental,Central
+17,Restaurant_017,Continental,Central
+18,Restaurant_018,Chinese,Central
+19,Restaurant_019,Indian,East
+20,Restaurant_020,Continental,West
+21,Restaurant_021,Continental,West
+22,Restaurant_022,Chinese,North
+23,Restaurant_023,South Indian,North
+24,Restaurant_024,Continental,Central
+25,Restaurant_025,Fast Food,North
+26,Restaurant_026,South Indian,East
+27,Restaurant_027,Fast Food,East
+28,Restaurant_028,Chinese,East
+29,Restaurant_029,Continental,Central
+30,Restaurant_030,Fast Food,West
+31,Restaurant_031,Chinese,South
+32,Restaurant_032,South Indian,North
+33,Restaurant_033,Continental,West
+34,Restaurant_034,Indian,South
+35,Restaurant_035,Indian,Central
+36,Restaurant_036,South Indian,Central
+37,Restaurant_037,South Indian,East
+38,Restaurant_038,Chinese,North
+39,Restaurant_039,Continental,West
+40,Restaurant_040,Continental,South
+41,Restaurant_041,Continental,North
+42,Restaurant_042,South Indian,Central
+43,Restaurant_043,Indian,South
+44,Restaurant_044,Fast Food,East
+45,Restaurant_045,Continental,West
+46,Restaurant_046,Chinese,East
+47,Restaurant_047,Chinese,East
+48,Restaurant_048,Indian,East
+49,Restaurant_049,Fast Food,East
+50,Restaurant_050,South Indian,West
+51,Restaurant_051,Chinese,South
+52,Restaurant_052,Indian,West
+53,Restaurant_053,South Indian,North
+54,Restaurant_054,Fast Food,Central
+55,Restaurant_055,Indian,North
+56,Restaurant_056,Indian,Central
+57,Restaurant_057,Chinese,East
+58,Restaurant_058,South Indian,West
+59,Restaurant_059,Continental,North
+60,Restaurant_060,Chinese,North
+61,Restaurant_061,South Indian,West
+62,Restaurant_062,Continental,West
+63,Restaurant_063,Indian,East
+64,Restaurant_064,Chinese,East
+65,Restaurant_065,Continental,North
+66,Restaurant_066,Indian,Central
+67,Restaurant_067,Chinese,North
+68,Restaurant_068,Indian,North
+69,Restaurant_069,Chinese,East
+70,Restaurant_070,Indian,East
+71,Restaurant_071,Fast Food,East
+72,Restaurant_072,Indian,Central
+73,Restaurant_073,Continental,West
+74,Restaurant_074,Fast Food,Central
+75,Restaurant_075,Continental,South
+76,Restaurant_076,Fast Food,East
+77,Restaurant_077,Indian,South
+78,Restaurant_078,Indian,South
+79,Restaurant_079,South Indian,South
+80,Restaurant_080,Fast Food,West
+81,Restaurant_081,Chinese,North
+82,Restaurant_082,Fast Food,North
+83,Restaurant_083,South Indian,West
+84,Restaurant_084,Fast Food,South
+85,Restaurant_085,Indian,South
+86,Restaurant_086,Fast Food,East
+87,Restaurant_087,South Indian,North
+88,Restaurant_088,Indian,West
+89,Restaurant_089,Continental,East
+90,Restaurant_090,Fast Food,West
