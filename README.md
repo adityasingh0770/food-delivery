@@ -17,7 +17,7 @@ An end-to-end analytics project that finds the **bottlenecks behind late and can
 | Cancellation rate | 7.6% |
 | Gross order value | ₹34.35 L |
 
-The 45-minute SLA is missed on most orders, so **average delivery time and severe-delay rate separate the drivers better than the binary delay flag**. A least-squares model of delivery time (`outputs/delay_drivers.csv`) isolates each factor's effect:
+The 45-minute SLA is missed on most orders, so **average delivery time and severe-delay rate separate the drivers better than the binary delay flag**. A least-squares model of delivery time (`outputs/delay_drivers.csv`) estimates each factor's effect while holding the others fixed. It explains about 23% of the variance (R² = 0.23), so these are average effects, and most order-to-order variation comes from factors not in the data:
 
 | Driver (vs baseline) | Extra minutes per order |
 |---|---|
