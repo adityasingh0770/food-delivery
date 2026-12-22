@@ -1,0 +1,6 @@
+distance_bucket,orders,avg_delivery_minutes,avg_minutes_over_sla,delay_rate,severe_delay_rate,cancellation_rate,avg_order_value
+0-3 km,742,59.37,16.19,76.68,19.41,7.95,774.91
+3-6 km,1055,62.42,18.67,78.48,27.87,6.16,788.43
+6-9 km,1006,67.11,22.6,89.17,34.99,8.15,743.34
+9-12 km,984,71.48,26.68,94.0,41.87,8.64,744.15
+12+ km,713,74.74,29.84,96.77,47.55,7.01,768.91

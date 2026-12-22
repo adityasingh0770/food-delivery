@@ -1,0 +1,13 @@
+metric,value
+total_orders,4500.0
+unique_customers,697.0
+unique_restaurants,90.0
+avg_delivery_minutes,66.9
+median_delivery_minutes,67.0
+p90_delivery_minutes,91.0
+sla_minutes,45.0
+delay_rate_pct,86.87
+severe_delay_rate_pct,34.24
+cancellation_rate_pct,7.58
+avg_order_value,763.35
+gross_order_value,3435055.36

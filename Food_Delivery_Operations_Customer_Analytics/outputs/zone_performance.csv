@@ -1,0 +1,6 @@
+zone,orders,avg_delivery_minutes,avg_minutes_over_sla,delay_rate,severe_delay_rate,cancellation_rate,avg_order_value
+North,975,67.59,23.31,87.69,35.69,6.97,766.1
+South,769,67.34,23.07,86.48,33.81,7.41,761.83
+West,963,66.73,22.4,88.06,34.37,9.14,765.35
+East,1060,66.67,22.56,86.42,33.77,6.89,771.38
+Central,733,66.06,21.86,85.27,33.29,7.5,747.02

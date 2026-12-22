@@ -1,0 +1,8 @@
+factor,minutes_effect,model_r2
+intercept,47.389,0.229
+traffic_level_High,14.321,0.229
+weather_Rain,9.84,0.229
+hour_type_Peak,6.113,0.229
+traffic_level_Medium,5.365,0.229
+weather_Cloudy,3.286,0.229
+distance_km,1.384,0.229

@@ -1,0 +1,7 @@
+city,orders,avg_delivery_minutes,avg_minutes_over_sla,delay_rate,severe_delay_rate,cancellation_rate,avg_order_value
+Chennai,796,67.69,23.36,88.19,35.8,6.53,777.1
+Mumbai,735,67.08,22.8,88.98,33.2,9.12,763.86
+Pune,798,66.98,22.73,87.34,34.21,6.89,755.89
+Bengaluru,813,66.78,22.6,85.24,34.56,9.72,761.61
+Delhi,714,66.69,22.56,86.27,34.59,5.74,777.17
+Hyderabad,644,65.98,21.73,84.94,32.76,7.3,741.87
