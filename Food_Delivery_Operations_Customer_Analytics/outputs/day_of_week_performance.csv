@@ -1,0 +1,8 @@
+day_of_week,orders,avg_delivery_minutes,avg_minutes_over_sla,delay_rate,severe_delay_rate,cancellation_rate,avg_order_value
+Monday,584,66.83,22.62,86.82,34.93,8.9,754.01
+Tuesday,625,66.14,22.01,85.6,32.48,8.96,782.29
+Wednesday,645,66.52,22.36,86.82,33.49,7.6,779.37
+Thursday,683,66.32,22.14,85.8,33.67,8.05,754.23
+Friday,665,68.53,24.14,88.72,37.89,5.41,749.73
+Saturday,618,66.22,21.9,87.06,33.01,7.61,746.31
+Sunday,680,67.64,23.33,87.21,34.12,6.76,776.71

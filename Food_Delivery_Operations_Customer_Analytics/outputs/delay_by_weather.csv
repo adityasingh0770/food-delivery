@@ -1,4 +1,4 @@
-weather,orders,avg_delivery_minutes,delay_rate,cancellation_rate
-Clear,2770,64.63682310469314,83.75451263537906,8.231046931407942
-Cloudy,1043,67.83892617449665,89.16586768935763,6.615532118887824
-Rain,687,74.59534206695778,95.92430858806405,6.404657933042213
+weather,orders,avg_delivery_minutes,avg_minutes_over_sla,delay_rate,severe_delay_rate,cancellation_rate,avg_order_value
+Rain,687,74.6,29.76,95.92,47.31,6.4,766.96
+Cloudy,1043,67.84,23.37,89.17,35.19,6.62,773.03
+Clear,2770,64.64,20.63,83.75,30.65,8.23,758.8

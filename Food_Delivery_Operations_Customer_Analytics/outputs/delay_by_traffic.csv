@@ -1,4 +1,4 @@
-traffic_level,orders,avg_delivery_minutes,delay_rate,cancellation_rate
-High,870,76.25172413793103,96.55172413793103,8.505747126436782
-Low,1534,61.644067796610166,79.72620599739244,6.97522816166884
-Medium,2096,66.8635496183206,88.07251908396947,7.633587786259542
+traffic_level,orders,avg_delivery_minutes,avg_minutes_over_sla,delay_rate,severe_delay_rate,cancellation_rate,avg_order_value
+High,870,76.25,31.33,96.55,52.87,8.51,754.83
+Medium,2096,66.86,22.41,88.07,33.16,7.63,752.13
+Low,1534,61.64,18.08,79.73,25.16,6.98,783.5

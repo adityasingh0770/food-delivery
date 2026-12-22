@@ -1,0 +1,6 @@
+cuisine,orders,avg_delivery_minutes,avg_minutes_over_sla,delay_rate,severe_delay_rate,cancellation_rate,avg_order_value
+South Indian,921,67.82,23.38,88.82,34.85,6.41,758.4
+Continental,957,67.18,22.89,87.15,34.69,8.36,760.45
+Indian,1011,67.01,22.81,86.94,34.92,7.81,749.82
+Chinese,725,66.46,22.25,86.21,32.55,7.03,763.18
+Fast Food,886,65.87,21.82,84.99,33.75,8.13,787.18

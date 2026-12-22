@@ -1,0 +1,4 @@
+customer_segment,orders,avg_delivery_minutes,avg_minutes_over_sla,delay_rate,severe_delay_rate,cancellation_rate,avg_order_value
+Loyal,913,66.07,21.93,85.21,33.84,8.65,777.61
+New,1292,66.55,22.4,86.46,33.98,6.66,768.4
+Regular,2295,67.42,23.1,87.76,34.55,7.67,754.83

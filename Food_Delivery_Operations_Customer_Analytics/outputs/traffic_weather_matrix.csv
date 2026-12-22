@@ -1,0 +1,10 @@
+traffic_level,weather,orders,avg_delivery_minutes,avg_minutes_over_sla,delay_rate,severe_delay_rate,cancellation_rate,avg_order_value
+High,Clear,540,74.27,29.39,95.37,50.0,8.7,748.02
+High,Cloudy,183,77.27,32.3,97.27,53.55,9.84,771.9
+High,Rain,147,82.26,37.26,100.0,62.59,6.12,758.6
+Low,Clear,961,59.29,16.1,75.75,20.71,7.6,787.09
+Low,Cloudy,339,63.79,19.85,83.78,29.79,6.49,774.14
+Low,Rain,234,68.2,23.62,90.17,36.75,5.13,782.29
+Medium,Clear,1269,64.59,20.33,84.87,29.94,8.51,741.97
+Medium,Cloudy,521,67.16,22.53,89.83,32.25,5.57,772.7
+Medium,Rain,306,75.8,30.85,98.37,48.04,7.52,759.26
